@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<messages>
+    <message id="1" date="2026-04-10">
+        <name>Иван</name>
+        <email>ivan.petrov@mail.ru</email>
+        <text>Интересует тур в Сочи на июль. Есть ли свободные места на группу из 4 человек?</text>
+    </message>
+    <message id="2" date="2026-04-22">
+        <name>Мария</name>
+        <email>m.sidorova@inbox.ru</email>
+        <text>Хотели бы узнать подробнее о европейском уикенде. Какие города включены в маршрут?</text>
+    </message>
+    <message id="3" date="2026-05-03">
+        <name>Александр</name>
+        <email>a.novikov@gmail.com</email>
+        <text>Добрый день! Можно ли забронировать тур в Таллин на двоих с вылетом в конце мая?</text>
+    </message>
+</messages>

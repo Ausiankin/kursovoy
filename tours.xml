@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tours>
+    <tour>
+        <id>1</id>
+        <category>sea</category>
+        <title>Санкт‑Петербург — культурная столица</title>
+        <city>Санкт‑Петербург</city>
+        <rating>3</rating>
+        <trips>245</trips>
+        <image>photoes/tour1.webp</image>
+        <description>Экскурсии по музеям, прогулки по Невскому, вечерние набережные.</description>
+        <price>500</price>
+        <duration>4 дня / 3 ночи</duration>
+        <season>Круглый год; лучше май–сентябрь</season>
+        <audience>Пары, друзья, любители культуры и архитектуры</audience>
+    </tour>
+    <tour>
+        <id>2</id>
+        <category>sea</category>
+        <title>Сочи — отдых у моря</title>
+        <city>Сочи</city>
+        <rating>5</rating>
+        <trips>310</trips>
+        <image>photoes/tour2.webp</image>
+        <description>Море, пляж, Олимпийский парк, Красная Поляна и канатные дороги.</description>
+        <price>1200</price>
+        <duration>7 дней / 6 ночей</duration>
+        <season>Май–октябрь</season>
+        <audience>Семьи с детьми, компании, любители моря и активного отдыха</audience>
+    </tour>
+    <tour>
+        <id>3</id>
+        <category>city</category>
+        <title>Европейский уикенд</title>
+        <city>Европа</city>
+        <rating>5</rating>
+        <trips>275</trips>
+        <image>photoes/tour3.webp</image>
+        <description>Старинные улочки, местная кухня, обзорные экскурсии.</description>
+        <price>2000</price>
+        <duration>5 дней / 4 ночи</duration>
+        <season>Весна и осень</season>
+        <audience>Пары, фотографы, ценители атмосферы Европы</audience>
+    </tour>
+    <tour>
+        <id>4</id>
+        <category>city</category>
+        <title>Минск — экскурсия по столице</title>
+        <city>Минск</city>
+        <rating>4</rating>
+        <trips>190</trips>
+        <image>photoes/tour4.webp</image>
+        <description>Современная архитектура, музеи, проспекты и уютные парки.</description>
+        <price>350</price>
+        <duration>2 дня / 1 ночь</duration>
+        <season>Круглый год</season>
+        <audience>Студенты, первое знакомство со столицей, короткий выезд</audience>
+    </tour>
+    <tour>
+        <id>5</id>
+        <category>city</category>
+        <title>Карпаты — горный отдых</title>
+        <city>Карпаты</city>
+        <rating>4</rating>
+        <trips>180</trips>
+        <image>photoes/tour5.webp</image>
+        <description>Горы, свежий воздух, походы, национальная кухня.</description>
+        <price>820</price>
+        <duration>6 дней / 5 ночей</duration>
+        <season>Июнь–сентябрь; зима для лыж</season>
+        <audience>Активный отдых, природа, небольшие группы</audience>
+    </tour>
+    <tour>
+        <id>6</id>
+        <category>city</category>
+        <title>Варшава — европейский экспресс‑тур</title>
+        <city>Варшава</city>
+        <rating>4</rating>
+        <trips>210</trips>
+        <image>photoes/tour6.webp</image>
+        <description>Современный город с историческим центром, уютными кафе и атмосферой Европы.</description>
+        <price>650</price>
+        <duration>3 дня / 2 ночи</duration>
+        <season>Весна–осень</season>
+        <audience>Уикенд-путешественники, шопинг и прогулки</audience>
+    </tour>
+    <tour>
+        <id>7</id>
+        <category>city</category>
+        <title>Вильнюс — прогулка по старому городу</title>
+        <city>Вильнюс</city>
+        <rating>5</rating>
+        <trips>320</trips>
+        <image>photoes/tour7.webp</image>
+        <description>Узкие улочки, старинные здания, смотровые площадки и уютные кофейни.</description>
+        <price>540</price>
+        <duration>3 дня / 2 ночи</duration>
+        <season>Май–сентябрь</season>
+        <audience>Пары, фотографии, неспешные экскурсии</audience>
+    </tour>
+    <tour>
+        <id>8</id>
+        <category>city</category>
+        <title>Киев — исторический уикенд</title>
+        <city>Киев</city>
+        <rating>4</rating>
+        <trips>185</trips>
+        <image>photoes/tour8.webp</image>
+        <description>Золотые купола, древние храмы, набережная Днепра и насыщенная экскурсионная программа.</description>
+        <price>700</price>
+        <duration>4 дня / 3 ночи</duration>
+        <season>Весна и осень</season>
+        <audience>История, архитектура, первое знакомство с городом</audience>
+    </tour>
+    <tour>
+        <id>9</id>
+        <category>sea</category>
+        <title>Одесса — отдых у моря</title>
+        <city>Одесса</city>
+        <rating>5</rating>
+        <trips>295</trips>
+        <image>photoes/tour9.webp</image>
+        <description>Море, пляжи, Приморский бульвар, Дерибасовская и знаменитая одесская кухня.</description>
+        <price>1050</price>
+        <duration>6 дней / 5 ночей</duration>
+        <season>Июнь–сентябрь</season>
+        <audience>Море, гастрономия, юмор и южная атмосфера</audience>
+    </tour>
+    <tour>
+        <id>10</id>
+        <category>city</category>
+        <title>Таллин — средневековая сказка</title>
+        <city>Таллин</city>
+        <rating>4</rating>
+        <trips>165</trips>
+        <image>photoes/tour10.webp</image>
+        <description>Средневековые стены, башни, старинные улочки и атмосфера настоящей сказки.</description>
+        <price>880</price>
+        <duration>4 дня / 3 ночи</duration>
+        <season>Май–сентябрь; рождественские ярмарки зимой</season>
+        <audience>Романтика, история, компактный европейский город</audience>
+    </tour>
+</tours>

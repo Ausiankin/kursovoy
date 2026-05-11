@@ -1,0 +1,273 @@
+/* Тёмная тема — применяется, когда body имеет класс .dark */
+
+body.dark {
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+/* Блоки */
+body.dark .section,
+body.dark .adv-card,
+body.dark .contact-card,
+body.dark .tour-block,
+body.dark .why-item {
+    background: #1e293b;
+    border-color: #334155;
+    color: #e2e8f0;
+}
+
+/* Заголовки */
+body.dark h1,
+body.dark h2,
+body.dark h3 {
+    color: #e2e8f0;
+}
+
+/* Текст */
+body.dark p,
+body.dark a {
+    color: #cbd5e1;
+}
+
+/* Навигация */
+body.dark nav {
+    background: #1e293b;
+}
+
+body.dark nav a {
+    color: #e2e8f0;
+}
+
+/* Футер */
+body.dark .footer {
+    background: #1e293b;
+    color: #e2e8f0;
+}
+
+/* Кнопка переключения темы */
+body.dark .theme-toggle {
+    background: #1e293b;
+    border-color: #334155;
+    color: #e2e8f0;
+}
+/* Галерея — тёмная тема */
+body.dark .gallery-item {
+    background: #1e293b;
+    border-color: #334155;
+}
+
+body.dark .gallery-item p {
+    color: #e2e8f0;
+}
+
+/* Если есть тени — делаем мягче */
+body.dark .gallery-item img {
+    box-shadow: 0 0 10px rgba(0,0,0,0.6);
+}
+
+/* Если есть белые рамки вокруг картинок */
+body.dark .gallery-item img {
+    border-color: #334155;
+}
+body.dark .gallery-item img:hover {
+    box-shadow: 0 0 15px rgba(21,101,192,0.5);
+}
+/* FAQ — тёмная тема */
+body.dark .faq-item {
+    background: #1e293b;
+    border-color: #334155;
+}
+
+body.dark .faq-question {
+    background: #334155;
+    color: #e2e8f0;
+}
+
+body.dark .faq-question:hover {
+    background: #3b475c;
+}
+
+body.dark .faq-answer {
+    color: #cbd5e1;
+    background: #1e293b;
+}
+/* Форма — тёмная тема */
+body.dark .contact-form {
+    background: #1e293b;
+    border: 1px solid #334155;
+    color: #e2e8f0;
+}
+
+body.dark .contact-form label {
+    color: #e2e8f0;
+}
+
+body.dark .contact-form input,
+body.dark .contact-form textarea {
+    background: #0f172a;
+    border: 1px solid #334155;
+    color: #e2e8f0;
+}
+
+body.dark .contact-form input::placeholder,
+body.dark .contact-form textarea::placeholder {
+    color: #64748b;
+}
+
+body.dark .contact-form button {
+    background: #334155;
+    color: #e2e8f0;
+    border: 1px solid #475569;
+}
+
+body.dark .contact-form button:hover {
+    background: #3b475c;
+}
+/* Тёмная тема — заголовочный блок туров */
+body.dark .tour-header {
+    background: #1e293b;
+    border-color: #334155;
+}
+
+body.dark .tour-header-text {
+    color: #cbd5e1;
+}
+
+/* Тёмная тема — статистика */
+body.dark .tour-stats div {
+    color: #e2e8f0;
+}
+
+body.dark .tour-stats strong {
+    color: #93c5fd; /* мягкий голубой вместо яркого синего */
+}
+
+body.dark .tour-card {
+    border-color: #334155;
+}
+
+body.dark .tour-card-content {
+    background: linear-gradient(to top, rgba(2, 6, 23, 0.85), rgba(2, 6, 23, 0.15));
+}
+
+body.dark .tour-card-rating {
+    color: #fbbf24;
+}
+/* Message-card — тёмная тема */
+body.dark .message-card {
+    background: #1e293b;
+    border-left-color: #3b82f6;
+}
+
+body.dark .message-card .msg-name {
+    color: #93c5fd;
+}
+
+body.dark .message-card .msg-date {
+    color: #94a3b8;
+}
+
+body.dark .message-card .msg-email {
+    color: #94a3b8;
+}
+
+body.dark .message-card .msg-text {
+    color: #e2e8f0;
+}
+
+body.dark .msg-new-badge {
+    background: #15803d;
+    color: #fff;
+}
+
+body.dark .msg-delete-btn {
+    border-color: #ef4444;
+    color: #ef4444;
+}
+
+body.dark .msg-delete-btn:hover {
+    background: #ef4444;
+    color: #fff;
+}
+
+body.dark .quick-pick-controls select,
+body.dark .quick-pick-controls button {
+    background: #0f172a;
+    border-color: #334155;
+    color: #e2e8f0;
+}
+
+body.dark .quick-pick-controls button {
+    background: #334155;
+}
+
+body.dark .quick-pick-controls button:hover {
+    background: #3b475c;
+}
+
+body.dark .quick-pick-result {
+    background: #0f172a;
+    border-color: #334155;
+    color: #e2e8f0;
+}
+
+body.dark .quick-pick-link {
+    background: #334155;
+    color: #e2e8f0;
+}
+
+body.dark .quick-pick-link:hover {
+    background: #3b475c;
+}
+
+body.dark .summary-hint {
+    color: #94a3b8;
+}
+
+body.dark .tour-modal-dialog {
+    background: #1e293b;
+    border-color: #334155;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+body.dark .tour-modal-close {
+    background: #334155;
+    color: #e2e8f0;
+}
+
+body.dark .tour-modal-close:hover {
+    background: #3b475c;
+}
+
+body.dark .tour-modal-text h2 {
+    color: #93c5fd;
+}
+
+body.dark .tour-modal-city {
+    color: #94a3b8;
+}
+
+body.dark .tour-modal-meta-label {
+    color: #cbd5e1;
+}
+
+body.dark .tour-modal-meta span:not(.tour-modal-meta-label) {
+    color: #e2e8f0;
+}
+
+body.dark .tour-modal-description {
+    color: #cbd5e1;
+}
+
+body.dark .tour-modal-cta {
+    background: #3b82f6;
+    color: #fff !important;
+}
+
+body.dark .tour-modal-cta:hover {
+    background: #2563eb;
+}
+
+body.dark #tour-modal-rating {
+    color: #fbbf24;
+}

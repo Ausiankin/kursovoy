@@ -1,0 +1,155 @@
+    <!DOCTYPE html>
+    <html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <title>Мечта - О нас</title>
+        <link rel="stylesheet" href="mini.css">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="dark.css">
+        <script src="theme.js" defer></script>
+
+    </head>
+    <body>
+<div class="theme-toggle" id="themeToggle">🌙</div>
+
+<header class="header-with-photo">
+    <div class="header-bg"></div>
+    <div class="header-content">
+        <img src="photoes/logo.svg" class="site-logo">
+        <div class="header-text">
+            <h1>Турагенство — Мечта</h1>
+            <p>Туристическое агентство для тех, кто хочет отдыхать ярко и без забот</p>
+        </div>
+    </div>
+</header>
+
+
+
+    <nav>
+        <a href="index.html">О нас</a>
+        <a href="tours.html">Туры</a>
+        <a href="advantages.html">Преимущества</a>
+        <a href="contacts.html">Контакты</a>
+    </nav>
+<img src="photoes/ship.svg" class="ship">
+
+    <div class="container">
+
+        <section class="section">
+            <h2>О компании "Мечта"</h2>
+            <p>
+                Мечта — современное туристическое агентство, которое помогает студентам, молодым специалистам и всем желающим 
+                открывать новые страны и города. Мы работаем с 2020 года и за это время организовали более 1500 поездок 
+                по Беларуси, Европе и странам СНГ.
+            </p>
+            <p>
+                Наша команда — это люди, которые сами любят путешествовать. Мы знаем, как важно, чтобы поездка была 
+                комфортной, безопасной и доступной по цене. Поэтому мы тщательно подбираем туры, проверяем партнёров 
+                и всегда остаёмся на связи с клиентами.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Наша миссия</h2>
+            <p>
+                Мы стремимся сделать путешествия доступными каждому. Независимо от бюджета, опыта или предпочтений — 
+                мы подберём маршрут, который подарит яркие эмоции и новые впечатления.
+            </p>
+        </section>
+
+        <section class="section quick-pick">
+            <h2>Быстрый подбор тура</h2>
+            <p>Ответьте на 2 вопроса, и мы подскажем подходящий тур.</p>
+
+            <div class="quick-pick-controls">
+                <select id="tripType">
+                    <option value="">Выберите формат отдыха</option>
+                    <option value="sea">Море и пляж</option>
+                    <option value="city">Экскурсии и города</option>
+                    <option value="mountains">Горы и природа</option>
+                </select>
+
+                <select id="tripBudget">
+                    <option value="">Выберите бюджет</option>
+                    <option value="low">до 600 Br</option>
+                    <option value="mid">600–1200 Br</option>
+                    <option value="high">от 1200 Br</option>
+                </select>
+
+                <button type="button" id="pickTourBtn">Подобрать</button>
+            </div>
+
+            <p id="pickTourResult" class="quick-pick-result">Здесь появится рекомендация.</p>
+            <a id="pickTourLink" class="quick-pick-link" href="tours.html">Смотреть подходящие туры</a>
+        </section>
+
+        <section class="section">
+            <h2>Галерея популярных направлений</h2>
+            <p>Куда чаще всего ездят наши клиенты:</p>
+
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="photoes/sochi.webp">
+                    <p>Сочи — море, солнце и горы</p>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="photoes/tour1.webp">
+                    <p>Санкт‑Петербург — культурная столица</p>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="photoes/tour5.webp">
+                    <p>Карпаты — горный отдых</p>
+                </div>
+            </div>
+        </section>
+<a href="contacts.html" class="floating-btn">✉️</a>
+<div id="lightbox" class="lightbox">
+    <img id="lightbox-img" src="">
+</div>
+
+    </div>
+    <section class="section">
+    <h2>Частые вопросы</h2>
+
+    <div class="faq-item">
+        <div class="faq-question">Как происходит бронирование тура?</div>
+        <div class="faq-answer">
+            Мы подбираем тур, согласовываем детали и оформляем договор. 
+            После оплаты вы получаете все документы и инструкции.
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question">Какие документы нужны для поездки?</div>
+        <div class="faq-answer">
+            Для большинства туров нужен только паспорт. 
+            Для поездок в Европу — действующая шенгенская виза.
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question">Можно ли вернуть деньги за тур?</div>
+        <div class="faq-answer">
+            Да, возврат возможен согласно условиям договора и правилам туроператора. 
+            Мы всегда помогаем клиентам в таких ситуациях.
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question">Вы работаете с группами?</div>
+        <div class="faq-answer">
+            Да, мы организуем групповые поездки, корпоративные туры и студенческие путешествия.
+        </div>
+    </div>
+</section>
+
+
+    <footer class="footer">
+    © Овсянкин П.Ю.
+    </footer>
+<script src="index.js"></script>
+
+    </body>
+    </html>

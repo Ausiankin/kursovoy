@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мечта — Контакты</title>
+        <link rel="stylesheet" href="mini.css">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="dark.css">
+        <script src="theme.js" defer></script>
+        <script src="xml.js"></script>
+</head>
+<body>
+<div class="theme-toggle" id="themeToggle">🌙</div>
+
+<header class="header-with-photo">
+    <div class="header-bg"></div>
+    <div class="header-content">
+            <img src="photoes/logo.svg" class="site-logo">
+        <h1>Контакты</h1>
+    </div>
+</header>
+
+<nav>
+    <a href="index.html">О нас</a>
+    <a href="tours.html">Туры</a>
+    <a href="advantages.html">Преимущества</a>
+    <a href="contacts.html">Контакты</a>
+</nav>
+<img src="photoes/ship.svg" class="ship">
+<div class="container">
+
+    <section class="section">
+        <h2>Связаться с нами</h2>
+        <p>Мы всегда рады помочь вам с подбором тура, консультацией или бронированием.</p>
+
+        <div class="contacts-grid">
+
+            <div class="contact-card">
+                <div class="contact-icon">📞</div>
+                <h3>Телефон</h3>
+                <p>+375 (44) 468‑30‑53</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">📧</div>
+                <h3>Email</h3>
+                <p>pavel.ausiankin@gmail.com</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">📍</div>
+                <h3>Адрес</h3>
+                <p>220006, г. Минск, ул. Свердлова, 13а</p>
+            </div>
+
+        </div>
+    </section>
+
+   <section class="section">
+    <h2>Мы на карте</h2>
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2350.694266850909!2d27.55959717668026!3d53.89228197246771!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46dbcfedc6f4c0d1%3A0x9f3c0e546d4b0f2a!2z0JHQtdC70L7RgNC-0LTRgdC60LDRjyDQkdC10LvQvtGA0L7QtNC40Y8g0LrQvtC70LvQtdC90LjRjw!5e0!3m2!1sru!2sby!4v1717171717171"
+        width="100%" height="350">
+    </iframe>
+</section>
+
+    <section class="section">
+        <h2>Напишите нам</h2>
+        <form class="contact-form" id="contactForm">
+            <label>Ваше имя</label>
+            <input type="text" id="formName" placeholder="Введите имя" required>
+
+            <label>Email</label>
+            <input type="email" id="formEmail" placeholder="Введите email" required>
+
+            <label>Сообщение</label>
+            <textarea id="formText" rows="4" placeholder="Ваш вопрос или пожелание" required></textarea>
+
+            <button type="submit">Отправить</button>
+        </form>
+        <p id="formSuccess" style="display:none;color:#2e7d32;margin-top:12px;font-weight:600;">
+            ✓ Сообщение сохранено. Мы свяжемся с вами в ближайшее время!
+        </p>
+    </section>
+
+    <!-- Сообщения из contacts.xml и localStorage -->
+    <section class="section" id="messages-section">
+        <h2>Сообщения из XML</h2>
+        <p style="color:#888;font-size:0.9rem;">Данные загружены из <code>contacts.xml</code> и сохранённых обращений.</p>
+        <div id="messages-container">
+            <p style="text-align:center;color:#aaa;">Загрузка...</p>
+        </div>
+    </section>
+
+</div>
+
+<footer class="footer">
+© Овсянкин П.Ю.
+</footer>
+
+<script src="contacts.js"></script>
+
+</body>
+</html>

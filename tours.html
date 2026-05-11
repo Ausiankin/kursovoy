@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мечта — Туры</title>
+        <link rel="stylesheet" href="mini.css">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="dark.css">
+        <script src="theme.js" defer></script>
+        <script src="xml.js"></script>
+</head>
+<body>
+<div class="theme-toggle" id="themeToggle">🌙</div>
+
+<header class="header-with-photo">
+    <div class="header-bg"></div>
+    <div class="header-content">
+            <img src="photoes/logo.svg" class="site-logo">
+        <h1>Наши туры</h1>
+    </div>
+</header>
+
+<nav>
+    <a href="index.html">О нас</a>
+    <a href="tours.html">Туры</a>
+    <a href="advantages.html">Преимущества</a>
+    <a href="contacts.html">Контакты</a>
+</nav>
+
+<img src="photoes/ship.svg" class="ship">
+
+<section class="section tour-header">
+    <h2>Путешествуй с «Мечтой»</h2>
+    <p class="tour-header-text">
+        Мы собрали лучшие направления для коротких поездок, отдыха у моря,
+        экскурсионных туров и европейских уикендов.
+        Выберите тур, который подарит вам новые эмоции.
+    </p>
+
+    <div class="tour-stats">
+        <div><strong class="counter" data-target="1500">0</strong>+<br>организованных поездок</div>
+        <div><strong class="counter" data-target="20">0</strong>+<br>направлений</div>
+        <div><strong class="counter" data-target="95">0</strong>%<br>довольных клиентов</div>
+    </div>
+</section>
+
+<div class="container">
+
+<section class="section">
+    <h2>Выберите тур</h2>
+
+    <div class="tour-filters">
+        <button data-filter="all" class="filter-btn active">Все</button>
+        <button data-filter="sea" class="filter-btn">Море</button>
+        <button data-filter="city" class="filter-btn">Экскурсии по городу</button>
+    </div>
+
+    <div id="tours-container">
+        <p style="text-align:center;color:#888;">Загрузка туров из XML...</p>
+    </div>
+
+</section>
+
+</div>
+
+<footer class="footer">
+© Овсянкин П.Ю.
+</footer>
+
+<div id="tour-modal" class="tour-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="tour-modal-title">
+    <div class="tour-modal-backdrop" data-modal-close></div>
+    <div class="tour-modal-dialog">
+        <button type="button" class="tour-modal-close" aria-label="Закрыть" data-modal-close>&times;</button>
+        <div class="tour-modal-body">
+            <img id="tour-modal-img" src="" alt="">
+            <div class="tour-modal-text">
+                <h2 id="tour-modal-title"></h2>
+                <p id="tour-modal-city" class="tour-modal-city"></p>
+                <div class="tour-modal-meta">
+                    <div><span class="tour-modal-meta-label">Длительность</span><span id="tour-modal-duration"></span></div>
+                    <div><span class="tour-modal-meta-label">Сезон</span><span id="tour-modal-season"></span></div>
+                    <div><span class="tour-modal-meta-label">Для кого</span><span id="tour-modal-audience"></span></div>
+                    <div><span class="tour-modal-meta-label">Рейтинг</span><span id="tour-modal-rating"></span></div>
+                    <div><span class="tour-modal-meta-label">Цена</span><span id="tour-modal-price"></span></div>
+                </div>
+                <p id="tour-modal-description" class="tour-modal-description"></p>
+                <a id="tour-modal-cta" href="contacts.html" class="tour-modal-cta">Оставить заявку</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="tours.js"></script>
+<a href="contacts.html" class="floating-btn">✉️</a>
+
+
+</body>
+</html>

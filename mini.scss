@@ -1,0 +1,13 @@
+$primary: #1565c0;
+
+nav {
+    background-color: $primary;
+
+    a {
+        color: white;
+
+        &:hover {
+            background-color: darken($primary, 10%);
+        }
+    }
+}
